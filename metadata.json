@@ -1,0 +1,6 @@
+{
+  "name": "Snail Sprint",
+  "description": "A cute, whimsical split-screen local multiplayer trivia racing game in a cozy garden setting with collectible snails and interactive events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
